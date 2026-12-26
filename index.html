@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knotty by MT: handmade crochet bouquets</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;background:#fffef7}
+a{color:#29493d}a:hover{color:#c00d6b}
+.nl{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.h2{margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(34px,3.6vw,50px);line-height:1.12;letter-spacing:-.01em;color:#c00d6b;text-wrap:balance}
+.card{display:flex;flex-direction:column;min-width:0}.card.off{display:none}
+.zoom{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.card:hover .zoom,.card:focus-visible .zoom{transform:scale(1.06)}
+.ci{outline:2px solid transparent;outline-offset:3px;transition:outline-color .2s}.chip:hover .ci{outline-color:#f0b0a9}.chip.on .ci{outline-color:#c00d6b}.chip.on .cl{color:#c00d6b;font-weight:700}
+.line:hover{background:#29493d!important;color:#fffef7!important}.btn:hover{filter:brightness(.92)}
+section{scroll-margin-top:140px}.wa:hover{background:#29493d!important;color:#fffef7!important}
+.bar{position:sticky;top:0;z-index:3}:focus-visible{outline:3px solid #c00d6b;outline-offset:3px}
+.hi{height:640px;object-position:72% 8%}.ht{position:absolute;left:clamp(20px,4vw,56px);top:0;bottom:0;justify-content:center;width:min(560px,46%)}
+@media (max-width:760px){.wat{display:none}.wa{padding:0 14px!important}.hi{height:400px;object-position:100% 30%}.ht{position:static;width:auto!important;padding:32px 20px 40px}.bar{padding-top:14px!important;padding-bottom:12px!important}.ci{width:60px!important;height:60px!important}.chip{width:84px!important}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body style="font-family: Poppins, system-ui, sans-serif; color: #40323c; background: #fffef7">
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; padding: 12px clamp(20px, 4vw, 56px); background: #fad9d2">
+<a href="#top" class="nl" aria-label="Knotty by MT, home" style="gap: 10px; align-items: flex-end; padding: 4px 0; color: #40323c"><img src="images/brand/knotty-logo.png" alt="Knotty" style="display: block; width: 138px; height: auto"><span style="font-size: 14px; font-weight: 500; line-height: 1; padding-bottom: 13px">by MT</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 16px; font-weight: 500"><a href="#bouquets" class="nl">Hand bouquets</a><a href="#flowers" class="nl">Single flowers</a><a href="#made" class="nl">Care</a></nav>
+<a href="https://wa.me/916379122467" data-wa target="_blank" rel="noopener" class="nl" style="gap: 8px; font-size: 16px; font-weight: 600"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l1 13H4zM8.5 8a3.5 3.5 0 0 1 7 0"></path></svg><span>Bag (<span data-bag>0</span>)</span></a>
+</header>
+<section id="top" class="hero" style="position: relative; background: #f8f0e2; overflow: hidden">
+<img src="images/hero/hero-bouquet.jpg" alt="A wrapped bouquet of crochet peonies, roses, daisies, a lily and lavender on ivory linen" class="hi" style="display: block; width: 100%; object-fit: cover">
+<div class="ht" style="display: flex; flex-direction: column; align-items: flex-start; gap: 24px"><h1 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(42px, 5.4vw, 80px); line-height: 1.05; letter-spacing: -.02em; color: #c00d6b; text-wrap: balance">Bouquets that never wilt</h1><p style="margin: 0; max-width: 420px; font-size: 18px; line-height: 1.6; text-wrap: pretty">Roses, peonies, tulips and more, crocheted by hand and wrapped ready to give.</p><a href="#bouquets" class="btn" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #c00d6b; color: #fffef7; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px">Shop hand bouquets</a></div>
+</section>
+<div class="bar" style="background: #fffef7; border-bottom: 1px solid #ecdcd2; padding: 24px clamp(20px, 4vw, 56px) 18px; overflow-x: auto"><div role="group" aria-label="Filter by flower" style="display: flex; justify-content: space-between; gap: 12px; max-width: 1080px; min-width: max-content; margin: 0 auto">
+<button class="chip on" aria-pressed="true" data-pick="all" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/bouquets/mixed-bouquet.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 30%"><span class="cl">All</span></button>
+<button class="chip" aria-pressed="false" data-pick="rose" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/flowers/rose.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 22%"><span class="cl">Rose</span></button>
+<button class="chip" aria-pressed="false" data-pick="peony" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/flowers/peony.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 22%"><span class="cl">Peony</span></button>
+<button class="chip" aria-pressed="false" data-pick="daisy" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/flowers/daisy.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 22%"><span class="cl">Daisy</span></button>
+<button class="chip" aria-pressed="false" data-pick="tulip" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/flowers/tulip.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 22%"><span class="cl">Tulip</span></button>
+<button class="chip" aria-pressed="false" data-pick="otulip" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/flowers/open-tulip.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 22%"><span class="cl">Open tulip</span></button>
+<button class="chip" aria-pressed="false" data-pick="lily" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/flowers/open-lily.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 22%"><span class="cl">Open lily</span></button>
+<button class="chip" aria-pressed="false" data-pick="lavender" style="display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0; border: 0; background: transparent; color: #40323c; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; flex: none; width: 104px"><img src="images/flowers/lavender.jpg" alt="" class="ci" style="width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: 50% 22%"><span class="cl">Lavender</span></button>
+</div></div>
+<section id="bouquets" style="padding: 64px clamp(20px, 4vw, 56px) 88px"><div style="max-width: 1328px; margin: 0 auto">
+<h2 class="h2" style="margin-bottom: 32px">Hand bouquets</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); gap: 48px 24px">
+<article class="card" data-f="rose peony daisy otulip lily lavender">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/mixed-bouquet.jpg" alt="Mixed bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Mixed bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹2,499</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">One peony among roses, daisies, a lily, an open tulip and lavender</p>
+<button class="line" data-add="Mixed bouquet" aria-label="Add Mixed bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="rose">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/rose-bouquet.jpg" alt="Rose bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Rose bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹2,199</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">Deep pink and blush roses in ivory and pink paper</p>
+<button class="line" data-add="Rose bouquet" aria-label="Add Rose bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="peony">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/peony-bouquet.jpg" alt="Peony bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Peony bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹2,399</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">Full pink and ivory peonies in sage paper</p>
+<button class="line" data-add="Peony bouquet" aria-label="Add Peony bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="tulip">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/tulip-bouquet.jpg" alt="Tulip bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Tulip bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹2,099</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">Ten tulips in pink, blush and yellow</p>
+<button class="line" data-add="Tulip bouquet" aria-label="Add Tulip bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="daisy">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/daisy-bouquet.jpg" alt="Daisy bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Daisy bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹1,999</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">Eleven white daisies in blush paper</p>
+<button class="line" data-add="Daisy bouquet" aria-label="Add Daisy bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="otulip">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/open-tulip-bouquet.jpg" alt="Open tulip bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Open tulip bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹2,199</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">Wide-open pink and yellow tulips in peach paper</p>
+<button class="line" data-add="Open tulip bouquet" aria-label="Add Open tulip bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="lily">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/open-lily-bouquet.jpg" alt="Open lily bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Open lily bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹2,299</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">White lilies with pink throats in green paper</p>
+<button class="line" data-add="Open lily bouquet" aria-label="Add Open lily bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="lavender">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/bouquets/lavender-bouquet.jpg" alt="Lavender bouquet of handmade crochet flowers" class="zoom" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover"></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 16px"><h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 23px; line-height: 1.2; color: #c00d6b">Lavender bouquet</h3><span style="font-size: 16px; font-weight: 600; white-space: nowrap">₹1,999</span></div>
+<p style="margin: 6px 0 14px; font-size: 15px; line-height: 1.5; text-wrap: pretty">A full armful of lavender, tied in lilac</p>
+<button class="line" data-add="Lavender bouquet" aria-label="Add Lavender bouquet to bag" style="margin-top: auto; align-self: flex-start; min-height: 44px; padding: 0 20px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+</div></div></section>
+<section id="flowers" style="background: #fad9d2; padding: 76px clamp(20px, 4vw, 56px) 84px"><div style="max-width: 1328px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px 48px; margin-bottom: 32px"><h2 class="h2">Single flowers</h2><p style="margin: 0; max-width: 420px; font-size: 18px; line-height: 1.5">Give one, or add a few to make your own bunch.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(165px, 45%), 1fr)); gap: 36px 20px">
+<article class="card" data-f="rose">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/flowers/rose.jpg" alt="Rose, handmade in crochet" class="zoom" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></div>
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.3; color: #c00d6b; padding-top: 12px">Rose</h3><span style="font-size: 16px; font-weight: 600; padding: 2px 0 12px">₹299</span>
+<button class="line" data-add="Single rose" aria-label="Add single rose to bag" style="margin-top: auto; width: 100%; min-height: 44px; padding: 0 8px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="peony">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/flowers/peony.jpg" alt="Peony, handmade in crochet" class="zoom" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></div>
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.3; color: #c00d6b; padding-top: 12px">Peony</h3><span style="font-size: 16px; font-weight: 600; padding: 2px 0 12px">₹399</span>
+<button class="line" data-add="Single peony" aria-label="Add single peony to bag" style="margin-top: auto; width: 100%; min-height: 44px; padding: 0 8px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="daisy">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/flowers/daisy.jpg" alt="Daisy, handmade in crochet" class="zoom" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></div>
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.3; color: #c00d6b; padding-top: 12px">Daisy</h3><span style="font-size: 16px; font-weight: 600; padding: 2px 0 12px">₹250</span>
+<button class="line" data-add="Single daisy" aria-label="Add single daisy to bag" style="margin-top: auto; width: 100%; min-height: 44px; padding: 0 8px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="tulip">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/flowers/tulip.jpg" alt="Tulip, handmade in crochet" class="zoom" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></div>
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.3; color: #c00d6b; padding-top: 12px">Tulip</h3><span style="font-size: 16px; font-weight: 600; padding: 2px 0 12px">₹279</span>
+<button class="line" data-add="Single tulip" aria-label="Add single tulip to bag" style="margin-top: auto; width: 100%; min-height: 44px; padding: 0 8px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="otulip">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/flowers/open-tulip.jpg" alt="Open tulip, handmade in crochet" class="zoom" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></div>
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.3; color: #c00d6b; padding-top: 12px">Open tulip</h3><span style="font-size: 16px; font-weight: 600; padding: 2px 0 12px">₹299</span>
+<button class="line" data-add="Single open tulip" aria-label="Add single open tulip to bag" style="margin-top: auto; width: 100%; min-height: 44px; padding: 0 8px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="lily">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/flowers/open-lily.jpg" alt="Open lily, handmade in crochet" class="zoom" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></div>
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.3; color: #c00d6b; padding-top: 12px">Open lily</h3><span style="font-size: 16px; font-weight: 600; padding: 2px 0 12px">₹379</span>
+<button class="line" data-add="Single open lily" aria-label="Add single open lily to bag" style="margin-top: auto; width: 100%; min-height: 44px; padding: 0 8px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+<article class="card" data-f="lavender">
+<div style="overflow: hidden; border-radius: 6px; background: #ece4d8"><img src="images/flowers/lavender.jpg" alt="Lavender, handmade in crochet" class="zoom" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></div>
+<h3 style="margin: 0; font-family: 'Libre Caslon Text', Georgia, serif; font-style: italic; font-weight: 400; font-size: 20px; line-height: 1.3; color: #c00d6b; padding-top: 12px">Lavender bunch</h3><span style="font-size: 16px; font-weight: 600; padding: 2px 0 12px">₹349</span>
+<button class="line" data-add="Lavender bunch" aria-label="Add lavender bunch to bag" style="margin-top: auto; width: 100%; min-height: 44px; padding: 0 8px; font: inherit; font-size: 16px; font-weight: 600; color: #29493d; background: transparent; border: 1.5px solid #29493d; border-radius: 4px; cursor: pointer">Add to bag</button>
+</article>
+</div></div></section>
+<section id="made" style="background: #29493d; color: #fffef7"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); align-items: stretch">
+<img src="images/hero/stitch-closeup.jpg" alt="Close view of crochet peonies, every stitch visible" style="display: block; width: 100%; height: 100%; max-height: 640px; object-fit: cover">
+<div style="padding: clamp(48px, 7vw, 104px) clamp(20px, 6vw, 88px); display: flex; flex-direction: column; justify-content: center; gap: 22px"><h2 class="h2" style="color: #fffef7">Look closely. It’s all yarn.</h2><p style="margin: 0; max-width: 500px; font-size: 18px; line-height: 1.65">Each petal is worked on its own, then layered and stitched into a bloom. The leaves and stems are yarn too, so nothing needs water.</p><p style="margin: 0; max-width: 500px; font-size: 18px; line-height: 1.65">To care for your flowers, dust them lightly and keep them out of harsh sun.</p></div></div></section>
+<div style="position: sticky; bottom: 20px; z-index: 4; height: 0; display: flex; justify-content: flex-end; align-items: flex-end; padding: 0 clamp(16px, 2.4vw, 32px)"><a href="https://wa.me/916379122467" data-wa target="_blank" rel="noopener" aria-label="Order on WhatsApp" class="wa" style="flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; border-radius: 26px; background: #fffef7; color: #29493d; border: 1.5px solid #29493d; text-decoration: none; font-size: 16px; font-weight: 600; box-shadow: 0 6px 20px rgba(41, 73, 61, .22); margin-bottom: 20px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8.2 8.2 0 1 1 8.4 19z"></path><path d="M9 10.5h6M9 13.5h4"></path></svg><span class="wat">Order on WhatsApp</span></a></div>
+<footer style="padding: 40px clamp(20px, 4vw, 56px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px 40px; font-size: 16px"><span style="display: inline-flex; align-items: flex-end; gap: 10px"><img src="images/brand/knotty-logo.png" alt="Knotty" style="display: block; width: 138px; height: auto"><span style="font-size: 14px; font-weight: 500; line-height: 1; padding-bottom: 13px">by MT</span></span><a href="https://wa.me/916379122467" target="_blank" rel="noopener" class="nl">WhatsApp +91 63791 22467</a><a href="https://www.instagram.com/knottybymt/" target="_blank" rel="noopener" class="nl">Instagram @knottybymt</a></footer>
+<script>
+const items = {};
+document.addEventListener('click', (e) => {
+  const add = e.target.closest('[data-add]');
+  if (add) {
+    items[add.dataset.add] = (items[add.dataset.add] || 0) + 1;
+    add.textContent = 'Added (' + items[add.dataset.add] + ')';
+    const price = {"Mixed bouquet": 2499, "Rose bouquet": 2199, "Peony bouquet": 2399, "Tulip bouquet": 2099, "Daisy bouquet": 1999, "Open tulip bouquet": 2199, "Open lily bouquet": 2299, "Lavender bouquet": 1999, "Single rose": 299, "Single peony": 399, "Single daisy": 250, "Single tulip": 279, "Single open tulip": 299, "Single open lily": 379, "Lavender bunch": 349};
+    const rs = (n) => '₹' + n.toLocaleString('en-IN');
+    const lines = Object.entries(items).map(([n, q]) => '- ' + q + ' x ' + n + (q > 1 ? ' (' + rs(price[n]) + ' each)' : '') + ' = ' + rs(q * price[n]));
+    const total = Object.entries(items).reduce((t, [n, q]) => t + q * price[n], 0);
+    const text = 'Hi Knotty by MT! I would like to order:\n' + lines.join('\n') + '\n\nTotal: ' + rs(total) + '\nDelivery charges extra';
+    document.querySelector('[data-bag]').textContent = Object.values(items).reduce((a, b) => a + b, 0);
+    document.querySelectorAll('[data-wa]').forEach((a) => { a.href = 'https://wa.me/916379122467?text=' + encodeURIComponent(text); });
+  }
+  const chip = e.target.closest('[data-pick]');
+  if (!chip) return;
+  document.querySelectorAll('[data-pick]').forEach((c) => {
+    c.classList.toggle('on', c === chip);
+    c.setAttribute('aria-pressed', c === chip);
+  });
+  document.querySelectorAll('[data-f]').forEach((card) => {
+    card.classList.toggle('off', chip.dataset.pick !== 'all' && !card.dataset.f.split(' ').includes(chip.dataset.pick));
+  });
+});
+</script>
+</body>
+</html>
